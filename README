@@ -1,0 +1,9 @@
+README andybot
+
+DESIGN CHOICES: I nested two methods to solve the road block because the getHint method returns a random int and
+I take advantage of it to create a different int each time to call in the solveRoadBlock method.
+
+KNOWN BUGS: n/a
+
+How many hours did you spend on this assignment?
+Answer: 4 hours
